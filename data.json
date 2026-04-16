@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What services do you offer?",
+    "answer": "We provide healthcare, education, food support, and counseling services.",
+    "tags": ["services", "support", "programs", "organization"]
+  },
+  {
+    "question": "How can I contact support?",
+    "answer": "You can reach support by email at support@example.org or by phone at (555) 010-2026.",
+    "tags": ["contact", "support", "help", "phone", "email"]
+  },
+  {
+    "question": "What are your working hours?",
+    "answer": "Our working hours are Monday through Friday, 9:00 AM to 5:00 PM.",
+    "tags": ["hours", "timings", "open", "close"]
+  },
+  {
+    "question": "Who is eligible for the programs?",
+    "answer": "Eligibility depends on the program, but most services are open to low-income families, students, and senior citizens.",
+    "tags": ["eligibility", "qualified", "programs"]
+  },
+  {
+    "question": "How do I book an appointment?",
+    "answer": "You can book an appointment by calling support or filling out the request form on the website.",
+    "tags": ["appointment", "book", "schedule"]
+  },
+  {
+    "question": "Do you accept walk-ins?",
+    "answer": "Yes, walk-ins are accepted during working hours, but appointments are recommended.",
+    "tags": ["walk-in", "visit", "appointment"]
+  }
+]
